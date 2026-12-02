@@ -1,0 +1,6 @@
+/OKerberang
+*.exe
+*.test
+*.out
+dist/
+build/
